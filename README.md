@@ -26,6 +26,14 @@ I'm **G**, a computer science student in Bangkok. I mostly build server-side sof
 | [**CodexUsageMonitor**](https://github.com/Deluxeg4/CodexUsageMonitor) | Codex rate limits on a Wio Terminal |
 | [**GpsSpeedometer10Hz**](https://github.com/Deluxeg4/GpsSpeedometer10Hz) | 10 Hz GPS speedometer on ESP32 |
 
+## Upstream contributions
+
+Merged pull request in another project:
+
+| Project | Contribution |
+| :--- | :--- |
+| [**cicada3301**](https://github.com/Dukotah/cicada3301/pull/81) | Offline integrity audit of the archive: signature replay and SHA-256 manifest |
+
 ## Toolbox
 
 <p align="center">
@@ -37,6 +45,6 @@ I'm **G**, a computer science student in Bangkok. I mostly build server-side sof
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
-    <img src="./profile/stats-light.svg" width="467" alt="GitHub statistics for Deluxeg4" />
+    <img src="./profile/stats-light.svg" height="150" alt="GitHub statistics for Deluxeg4" />
   </picture>
 </p>
