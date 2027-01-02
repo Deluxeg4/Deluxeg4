@@ -8,38 +8,36 @@ on:
       - ".github/workflows/update-profile-cards.yml"
   workflow_dispatch:
 
+concurrency:
+  group: profile-cards
+
 jobs:
   cards:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    strategy:
-      max-parallel: 1
-      matrix:
-        card: [stats, top-langs, streak]
-        theme: [tokyonight, default]
     steps:
       - uses: actions/checkout@v6
 
-      - name: Generate GitHub stats cards
-        if: matrix.card != 'streak'
+      - name: Generate dark stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
-          card: ${{ matrix.card }}
-          options: username=${{ github.repository_owner }}&show_icons=true&layout=compact&hide_border=true&theme=${{ matrix.theme }}
-          path: profile/${{ matrix.card }}-${{ matrix.theme }}.svg
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&bg_color=0d1117&title_color=f0f6fc&text_color=b1bac4&icon_color=8b949e&border_color=30363d
+          path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate contribution streak card
-        if: matrix.card == 'streak'
-        uses: DenverCoder1/github-readme-streak-stats@v1
+      - name: Generate light stats card
+        uses: stats-organization/github-readme-stats-action@v2
         with:
-          options: user=${{ github.repository_owner }}&theme=${{ matrix.theme }}&hide_border=true
-          path: profile/streak-${{ matrix.theme }}.svg
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&bg_color=ffffff&title_color=1f2328&text_color=59636e&icon_color=59636e&border_color=d1d9e0
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit generated card
+      - name: Commit generated cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile/stats-dark.svg profile/stats-light.svg
           git diff --cached --quiet || (git commit -m "Update profile cards" && git push)

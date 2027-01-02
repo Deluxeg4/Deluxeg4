@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-labelledby="t">
+  <title id="t">DELUXEG4: server systems, plugins and embedded devices</title>
+  <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#21262d"/></pattern></defs>
+  <rect x="0.5" y="0.5" width="799" height="259" rx="4.5" fill="#0d1117" stroke="#30363d"/>
+  <rect x="10" y="10" width="780" height="240" fill="url(#g)"/>
+  <g fill="none" stroke="#6e7681" stroke-width="1.5"><path d="M12 28V12H28"/><path d="M772 12H788V28"/><path d="M12 232V248H28"/><path d="M772 248H788V232"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="36" y="48" font-size="14" fill="#8b949e" letter-spacing="2">DELUXEG4 // LAB NOTEBOOK</text>
+    <text x="764" y="48" font-size="14" fill="#8b949e" letter-spacing="2" text-anchor="end">BKK · TH</text>
+    <path d="M36 66H764" stroke="#21262d"/>
+    <text x="34" y="160" font-size="76" fill="#f0f6fc" letter-spacing="6" font-weight="700">DELUXEG4</text>
+    <path d="M36 188H132" stroke="#f0f6fc" stroke-width="2"/><path d="M132 188H764" stroke="#30363d"/>
+    <text x="36" y="226" font-size="20" fill="#b1bac4" letter-spacing="0">server systems · plugins · embedded devices</text>
+    <g stroke="#484f58" fill="none"><path d="M610 105H630V134H650"/><path d="M610 163H630V134"/></g>
+    <rect x="518" y="90" width="92" height="30" rx="3" fill="#0d1117" stroke="#484f58"/><text x="564.0" y="110" font-size="14" fill="#b1bac4" letter-spacing="1" text-anchor="middle">queue</text>
+    <rect x="518" y="148" width="92" height="30" rx="3" fill="#0d1117" stroke="#484f58"/><text x="564.0" y="168" font-size="14" fill="#b1bac4" letter-spacing="1" text-anchor="middle">plugin</text>
+    <rect x="650" y="119" width="104" height="30" rx="3" fill="#0d1117" stroke="#484f58"/><text x="702.0" y="139" font-size="14" fill="#b1bac4" letter-spacing="1" text-anchor="middle">server</text>
+    <circle cx="630" cy="134" r="3.5" fill="#f0f6fc"/>
+  </g>
+</svg>
